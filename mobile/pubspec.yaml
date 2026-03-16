@@ -1,0 +1,38 @@
+name: volo
+description: A micro-language learning mobile SaaS.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  hooks_riverpod: ^2.3.6
+  riverpod: ^2.3.6
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.6.0+eol
+  path_provider: ^2.1.2
+  path: ^1.8.3
+  dio: ^5.3.2
+  uuid: ^4.1.0
+  flutter_tts: ^3.8.3
+  speech_to_text: ^6.3.0
+  shared_preferences: ^2.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.11.0
+  build_runner: ^2.4.6
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/words_db.json
+    - assets/data/missions_db.json
+    - assets/data/ultimate_words_db.json
+

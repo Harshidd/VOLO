@@ -1,0 +1,40 @@
+{
+  "en": [
+    { "id": "en_1", "word": "Hello", "tr": "Merhaba", "category": "Daily", "sentence": "Hello, how are you?", "sentenceTr": "Merhaba, nasılsın?" },
+    { "id": "en_2", "word": "Please", "tr": "Lütfen", "category": "Daily", "sentence": "A coffee, please.", "sentenceTr": "Bir kahve, lütfen." },
+    { "id": "en_3", "word": "Thanks", "tr": "Teşekkürler", "category": "Daily", "sentence": "Thanks for your help.", "sentenceTr": "Yardımın için teşekkürler." },
+    { "id": "en_4", "word": "Bill", "tr": "Hesap", "category": "Restaurant", "sentence": "Can I have the bill, please?", "sentenceTr": "Hesabı alabilir miyim, lütfen?" },
+    { "id": "en_5", "word": "Water", "tr": "Su", "category": "Restaurant", "sentence": "A glass of water, please.", "sentenceTr": "Bir bardak su, lütfen." },
+    { "id": "en_6", "word": "Bread", "tr": "Ekmek", "category": "Market", "sentence": "Is this bread fresh?", "sentenceTr": "Bu ekmek taze mi?" },
+    { "id": "en_7", "word": "Where", "tr": "Nerede", "category": "Travel", "sentence": "Where is the train station?", "sentenceTr": "Tren istasyonu nerede?" },
+    { "id": "en_8", "word": "Price", "tr": "Fiyat", "category": "Market", "sentence": "What is the price of this?", "sentenceTr": "Bunun fiyatı nedir?" },
+    { "id": "en_9", "word": "Ticket", "tr": "Bilet", "category": "Travel", "sentence": "One ticket to London, please.", "sentenceTr": "Londra'ya bir bilet, lütfen." },
+    { "id": "en_10", "word": "Help", "tr": "Yardım", "category": "Emergency", "sentence": "Can you help me?", "sentenceTr": "Bana yardım edebilir misiniz?" }
+  ],
+  "de": [
+    { "id": "de_1", "word": "Hallo", "tr": "Merhaba", "category": "Daily", "sentence": "Hallo, wie geht es dir?", "sentenceTr": "Merhaba, nasılsın?" },
+    { "id": "de_2", "word": "Bitte", "tr": "Lütfen / Buyrun", "category": "Daily", "sentence": "Einen Kaffee, bitte.", "sentenceTr": "Bir kahve, lütfen." },
+    { "id": "de_3", "word": "Danke", "tr": "Teşekkürler", "category": "Daily", "sentence": "Danke für die Hilfe.", "sentenceTr": "Yardım için teşekkürler." },
+    { "id": "de_4", "word": "Rechnung", "tr": "Hesap", "category": "Restaurant", "sentence": "Die Rechnung, bitte.", "sentenceTr": "Hesap, lütfen." },
+    { "id": "de_5", "word": "Wasser", "tr": "Su", "category": "Restaurant", "sentence": "Ein Glas Wasser, bitte.", "sentenceTr": "Bir bardak su, lütfen." },
+    { "id": "de_6", "word": "Brot", "tr": "Ekmek", "category": "Market", "sentence": "Ist das Brot frisch?", "sentenceTr": "Ekmek taze mi?" },
+    { "id": "de_7", "word": "Bahnhof", "tr": "Tren İstasyonu", "category": "Travel", "sentence": "Wo ist der Bahnhof?", "sentenceTr": "Tren istasyonu nerede?" },
+    { "id": "de_8", "word": "Fahrkarte", "tr": "Bilet", "category": "Travel", "sentence": "Eine Fahrkarte nach Berlin, bitte.", "sentenceTr": "Berlin'e bir bilet, lütfen." },
+    { "id": "de_9", "word": "Preis", "tr": "Fiyat", "category": "Market", "sentence": "Was ist der Preis?", "sentenceTr": "Fiyatı nedir?" },
+    { "id": "de_10", "word": "Hilfe", "tr": "Yardım", "category": "Emergency", "sentence": "Ich brauche Hilfe.", "sentenceTr": "Yardıma ihtiyacım var." }
+  ],
+  "nl": [
+    { "id": "nl_1", "word": "Hoi", "tr": "Selam / Merhaba", "category": "Daily", "sentence": "Hoi, hoe gaat het?", "sentenceTr": "Selam, nasıl gidiyor?" },
+    { "id": "nl_2", "word": "Alstublieft", "tr": "Lütfen / Buyrun", "category": "Daily", "sentence": "Een koffie, alstublieft.", "sentenceTr": "Bir kahve, lütfen." },
+    { "id": "nl_3", "word": "Dank u", "tr": "Teşekkürler", "category": "Daily", "sentence": "Dank u voor de hulp.", "sentenceTr": "Yardım için teşekkürler." },
+    { "id": "nl_4", "word": "Rekening", "tr": "Hesap", "category": "Restaurant", "sentence": "Mag ik de rekening?", "sentenceTr": "Hesabı alabilir miyim?" },
+    { "id": "nl_5", "word": "Water", "tr": "Su", "category": "Restaurant", "sentence": "Een glas water, graag.", "sentenceTr": "Bir bardak su, lütfen." },
+    { "id": "nl_6", "word": "Brood", "tr": "Ekmek", "category": "Market", "sentence": "Is het brood vers?", "sentenceTr": "Ekmek taze mi?" },
+    { "id": "nl_7", "word": "Treinstation", "tr": "Tren İstasyonu", "category": "Travel", "sentence": "Waar is het treinstation?", "sentenceTr": "Tren istasyonu nerede?" },
+    { "id": "nl_8", "word": "Kaartje", "tr": "Bilet", "category": "Travel", "sentence": "Een kaartje naar Amsterdam, alstublieft.", "sentenceTr": "Amsterdam'a bir bilet, lütfen." },
+    { "id": "nl_9", "word": "Prijs", "tr": "Fiyat", "category": "Market", "sentence": "Wat is de prijs hiervan?", "sentenceTr": "Bunun fiyatı nedir?" },
+    { "id": "nl_10", "word": "Hulp", "tr": "Yardım", "category": "Emergency", "sentence": "Ik heb hulp nodig.", "sentenceTr": "Yardıma ihtiyacım var." },
+    { "id": "nl_11", "word": "Tasje", "tr": "Poşet", "category": "Market", "sentence": "Wilt u een tasje?", "sentenceTr": "Poşet ister misiniz?" },
+    { "id": "nl_12", "word": "Pinnen", "tr": "Kartla ödemek", "category": "Market", "sentence": "Mag ik pinnen?", "sentenceTr": "Kartla ödeyebilir miyim?" }
+  ]
+}

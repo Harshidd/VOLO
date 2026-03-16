@@ -1,0 +1,74 @@
+{
+  "en": {
+    "core": [
+      { "w": "Hello", "tr": "Merhaba", "s": "Hello, how are you?", "str": "Merhaba, nasılsın?", "ctx": "Social" },
+      { "w": "Thank you", "tr": "Teşekkür ederim", "s": "Thank you for your help.", "str": "Yardımın için teşekkür ederim.", "ctx": "Social" },
+      { "w": "Help", "tr": "Yardım", "s": "I need help.", "str": "Yardıma ihtiyacım var.", "ctx": "Emergency" },
+      { "w": "Hospital", "tr": "Hastane", "s": "Where is the hospital?", "str": "Hastane nerede?", "ctx": "Health" },
+      { "w": "Doctor", "tr": "Doktor", "s": "I need to see a doctor.", "str": "Bir doktor görmem gerekiyor.", "ctx": "Health" },
+      { "w": "Pharmacy", "tr": "Eczane", "s": "Where is the pharmacy?", "str": "Eczane nerede?", "ctx": "Health" },
+      { "w": "Passport", "tr": "Pasaport", "s": "Here is my passport.", "str": "İşte pasaportum.", "ctx": "Official" },
+      { "w": "Visa", "tr": "Vize", "s": "I have a visa.", "str": "Vizem var.", "ctx": "Official" },
+      { "w": "Appointment", "tr": "Randevu", "s": "I have an appointment.", "str": "Randevum var.", "ctx": "Official" },
+      { "w": "Price", "tr": "Fiyat", "s": "What is the price?", "str": "Fiyatı nedir?", "ctx": "Shopping" },
+      { "w": "Discount", "tr": "İndirim", "s": "Is there a discount?", "str": "İndirim var mı?", "ctx": "Shopping" },
+      { "w": "Expensive", "tr": "Pahalı", "s": "This is too expensive.", "str": "Bu çok pahalı.", "ctx": "Shopping" },
+      { "w": "One", "tr": "Bir", "s": "One ticket please.", "str": "Bir bilet lütfen.", "ctx": "Numbers" },
+      { "w": "Two", "tr": "İki", "s": "Two coffees.", "str": "İki kahve.", "ctx": "Numbers" },
+      { "w": "Three", "tr": "Üç", "s": "Three people.", "str": "Üç kişi.", "ctx": "Numbers" },
+      { "w": "Ten", "tr": "On", "s": "It costs ten euros.", "str": "On euro tutuyor.", "ctx": "Numbers" },
+      { "w": "Where", "tr": "Nerede", "s": "Where is the toilet?", "str": "Tuvalet nerede?", "ctx": "Survival" },
+      { "w": "Water", "tr": "Su", "s": "Give me water.", "str": "Bana su ver.", "ctx": "Survival" },
+      { "w": "Taxi", "tr": "Taksi", "s": "Call a taxi.", "str": "Taksi çağır.", "ctx": "Transport" },
+      { "w": "Airport", "tr": "Havalimanı", "s": "To the airport.", "str": "Havalimanına.", "ctx": "Transport" }
+    ]
+  },
+  "de": {
+    "core": [
+      { "w": "Hallo", "tr": "Merhaba", "s": "Hallo, wie geht es dir?", "str": "Merhaba, nasılsın?", "ctx": "Social" },
+      { "w": "Danke", "tr": "Teşekkür ederim", "s": "Danke für deine Hilfe.", "str": "Yardımın için teşekkür ederim.", "ctx": "Social" },
+      { "w": "Hilfe", "tr": "Yardım", "s": "Ich brauche Hilfe.", "str": "Yardıma ihtiyacım var.", "ctx": "Emergency" },
+      { "w": "Krankenhaus", "tr": "Hastane", "s": "Wo ist das Krankenhaus?", "str": "Hastane nerede?", "ctx": "Health" },
+      { "w": "Arzt", "tr": "Doktor", "s": "Ich muss zum Arzt.", "str": "Bir doktor görmem gerekiyor.", "ctx": "Health" },
+      { "w": "Apotheke", "tr": "Eczane", "s": "Wo ist die Apotheke?", "str": "Eczane nerede?", "ctx": "Health" },
+      { "w": "Reisepass", "tr": "Pasaport", "s": "Hier ist mein Reisepass.", "str": "İşte pasaportum.", "ctx": "Official" },
+      { "w": "Visum", "tr": "Vize", "s": "Ich habe ein Visum.", "str": "Vizem var.", "ctx": "Official" },
+      { "w": "Termin", "tr": "Randevu", "s": "Ich habe einen Termin.", "str": "Randevum var.", "ctx": "Official" },
+      { "w": "Preis", "tr": "Fiyat", "s": "Was ist der Preis?", "str": "Fiyatı nedir?", "ctx": "Shopping" },
+      { "w": "Rabatt", "tr": "İndirim", "s": "Gibt es einen Rabatt?", "str": "İndirim var mı?", "ctx": "Shopping" },
+      { "w": "Teuer", "tr": "Pahalı", "s": "Das ist zu teuer.", "str": "Bu çok pahalı.", "ctx": "Shopping" },
+      { "w": "Eins", "tr": "Bir", "s": "Ein Ticket, bitte.", "str": "Bir bilet lütfen.", "ctx": "Numbers" },
+      { "w": "Zwei", "tr": "İki", "s": "Zwei Kaffee.", "str": "İki kahve.", "ctx": "Numbers" },
+      { "w": "Drei", "tr": "Üç", "s": "Drei Personen.", "str": "Üç kişi.", "ctx": "Numbers" },
+      { "w": "Zehn", "tr": "On", "s": "Es kostet zehn Euro.", "str": "On euro tutuyor.", "ctx": "Numbers" },
+      { "w": "Wo", "tr": "Nerede", "s": "Wo ist die Toilette?", "str": "Tuvalet nerede?", "ctx": "Survival" },
+      { "w": "Wasser", "tr": "Su", "s": "Gib mir Wasser.", "str": "Bana su ver.", "ctx": "Survival" },
+      { "w": "Taxi", "tr": "Taksi", "s": "Rufen Sie ein Taxi.", "str": "Taksi çağır.", "ctx": "Transport" },
+      { "w": "Flughafen", "tr": "Havalimanı", "s": "Zum Flughafen.", "str": "Havalimanına.", "ctx": "Transport" }
+    ]
+  },
+  "nl": {
+    "core": [
+      { "w": "Hallo", "tr": "Merhaba", "s": "Hallo, hoe gaat het?", "str": "Merhaba, nasılsın?", "ctx": "Social" },
+      { "w": "Bedankt", "tr": "Teşekkür ederim", "s": "Bedankt voor je hulp.", "str": "Yardımın için teşekkür ederim.", "ctx": "Social" },
+      { "w": "Help", "tr": "Yardım", "s": "Ik heb hulp nodig.", "str": "Yardıma ihtiyacım var.", "ctx": "Emergency" },
+      { "w": "Ziekenhuis", "tr": "Hastane", "s": "Waar is het ziekenhuis?", "str": "Hastane nerede?", "ctx": "Health" },
+      { "w": "Dokter", "tr": "Doktor", "s": "Ik moet naar de dokter.", "str": "Bir doktor görmem gerekiyor.", "ctx": "Health" },
+      { "w": "Apotheek", "tr": "Eczane", "s": "Waar is de apotheek?", "str": "Eczane nerede?", "ctx": "Health" },
+      { "w": "Paspoort", "tr": "Pasaport", "s": "Hier is mijn paspoort.", "str": "İşte pasaportum.", "ctx": "Official" },
+      { "w": "Visum", "tr": "Vize", "s": "Ik heb een visum.", "str": "Vizem var.", "ctx": "Official" },
+      { "w": "Afspraak", "tr": "Randevu", "s": "Ik heb een afspraak.", "str": "Randevum var.", "ctx": "Official" },
+      { "w": "Prijs", "tr": "Fiyat", "s": "Wat is de prijs?", "str": "Fiyatı nedir?", "ctx": "Shopping" },
+      { "w": "Korting", "tr": "İndirim", "s": "Is er korting?", "str": "İndirim var mı?", "ctx": "Shopping" },
+      { "w": "Duur", "tr": "Pahalı", "s": "Dat is te duur.", "str": "Bu çok pahalı.", "ctx": "Shopping" },
+      { "w": "Eén", "tr": "Bir", "s": "Eén ticket, alstublieft.", "str": "Bir bilet lütfen.", "ctx": "Numbers" },
+      { "w": "Twee", "tr": "İki", "s": "Twee koffie.", "str": "İki kahve.", "ctx": "Numbers" },
+      { "w": "Drie", "tr": "Üç", "s": "Drie personen.", "str": "Üç kişi.", "ctx": "Numbers" },
+      { "w": "Tien", "tr": "On", "s": "Het kost tien euro.", "str": "On euro tutuyor.", "ctx": "Numbers" },
+      { "w": "Waar", "tr": "Nerede", "s": "Waar is het toilet?", "str": "Tuvalet nerede?", "ctx": "Survival" },
+      { "w": "Water", "tr": "Su", "s": "Geef me water.", "str": "Bana su ver.", "ctx": "Survival" },
+      { "w": "Taxi", "tr": "Taksi", "s": "Bel een taxi.", "str": "Taksi çağır.", "ctx": "Transport" },
+      { "w": "Luchthaven", "tr": "Havalimanı", "s": "Naar de luchthaven.", "str": "Havalimanına.", "ctx": "Transport" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+*.apk
+*.aab
+*.exe
+.env
+.DS_Store
+.vscode/
+.idea/
+*.log

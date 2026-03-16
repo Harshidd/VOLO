@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "data": [
+    {
+      "word": "The",
+      "translations": { "tr": "O", "de": "Der/Die/Das", "nl": "De/Het" },
+      "rank": 1,
+      "context": "General",
+      "sentences": [
+        { "text": "The coffee is hot.", "tr": "Kahve sıcak." },
+        { "text": "I see the bus.", "tr": "Otobüsü görüyorum." }
+      ]
+    },
+    {
+      "word": "Be",
+      "translations": { "tr": "Olmak", "de": "Sein", "nl": "Zijn" },
+      "rank": 2,
+      "context": "General",
+      "sentences": [
+        { "text": "Be careful.", "tr": "Dikkatli ol." },
+        { "text": "I want to be a pilot.", "tr": "Pilot olmak istiyorum." }
+      ]
+    },
+    {
+      "word": "Of",
+      "translations": { "tr": "-in, -ın", "de": "Von", "nl": "Van" },
+      "rank": 3,
+      "context": "General",
+      "sentences": [
+        { "text": "The color of the car.", "tr": "Arabanın rengi." },
+        { "text": "A cup of tea.", "tr": "Bir fincan çay." }
+      ]
+    },
+    {
+      "word": "And",
+      "translations": { "tr": "Ve", "de": "Und", "nl": "En" },
+      "rank": 4,
+      "context": "General",
+      "sentences": [
+        { "text": "Me and you.", "tr": "Ben ve sen." },
+        { "text": "Bread and water.", "tr": "Ekmek ve su." }
+      ]
+    },
+    {
+      "word": "A",
+      "translations": { "tr": "Bir", "de": "Ein", "nl": "Een" },
+      "rank": 5,
+      "context": "General",
+      "sentences": [
+        { "text": "A beautiful day.", "tr": "Güzel bir gün." },
+        { "text": "I have a pen.", "tr": "Bir kalemim var." }
+      ]
+    }
+  ]
+}
